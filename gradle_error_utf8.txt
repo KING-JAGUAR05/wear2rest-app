@@ -1,0 +1,1561 @@
+﻿Initialized native services in: D:\gradle-cache\native
+Initialized jansi services in: D:\gradle-cache\native
+The client will now receive all logging from the daemon (pid: 28776). The daemon log file: D:\gradle-cache\daemon\8.14.3\daemon-28776.out.log
+Starting 11th build in daemon [uptime: 3 hrs 13 mins 25.863 secs, performance: 100%, GC rate: 0.00/s, heap usage: 2% of 2 GiB, non-heap usage: 20% of 512 MiB]
+Using 12 worker leases.
+Now considering [C:\wear2rest 2.0\Wear2RestNew\android, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-core\expo-module-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-dev-launcher\expo-dev-launcher-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-autolinking\android\expo-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Starting process 'command 'node''. Working directory: C:\wear2rest 2.0\Wear2RestNew\android Command: node --print require.resolve('@react-native/gradle-plugin/package.json', { paths: [require.resolve('react-native/package.json')] })
+Successfully started process 'command 'node''
+Starting process 'command 'node''. Working directory: C:\wear2rest 2.0\Wear2RestNew\android Command: node --print require.resolve('expo-modules-autolinking/package.json', { paths: [require.resolve('expo/package.json')] })
+Successfully started process 'command 'node''
+Now considering [C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\android, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-core\expo-module-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-dev-launcher\expo-dev-launcher-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-autolinking\android\expo-gradle-plugin] as hierarchies to watch
+Resolved plugin [id: 'org.gradle.toolchains.foojay-resolver-convention', version: '0.5.0']
+Now considering [C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-autolinking\android\expo-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\android, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-core\expo-module-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-dev-launcher\expo-dev-launcher-gradle-plugin] as hierarchies to watch
+
+> Configure project :gradle-plugin
+Evaluating project ':gradle-plugin' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.1.20', apply: false]
+
+> Configure project :gradle-plugin:react-native-gradle-plugin
+Evaluating project ':gradle-plugin:react-native-gradle-plugin' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin\react-native-gradle-plugin\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.1.20']
+Resolved plugin [id: 'java-gradle-plugin']
+Build 605f3600-35e9-4552-97a9-5524ae037077 is started
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+
+> Configure project :gradle-plugin:settings-plugin
+Evaluating project ':gradle-plugin:settings-plugin' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin\settings-plugin\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.1.20']
+Resolved plugin [id: 'java-gradle-plugin']
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+
+> Configure project :gradle-plugin:shared
+Evaluating project ':gradle-plugin:shared' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin\shared\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.1.20']
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+
+> Configure project :gradle-plugin:shared-testutil
+Evaluating project ':gradle-plugin:shared-testutil' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin\shared-testutil\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.1.20']
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+Resolved plugin [id: 'com.facebook.react.settings']
+
+> Configure project :expo-gradle-plugin
+Evaluating project ':expo-gradle-plugin' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-autolinking\android\expo-gradle-plugin\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.1.20', apply: false]
+Resolved plugin [id: 'java-gradle-plugin']
+
+> Configure project :expo-gradle-plugin:expo-autolinking-plugin
+Evaluating project ':expo-gradle-plugin:expo-autolinking-plugin' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-autolinking\android\expo-gradle-plugin\expo-autolinking-plugin\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm']
+Resolved plugin [id: 'java-gradle-plugin']
+Build a951e42d-b00f-473c-8a28-dbc42469d9d5 is started
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+
+> Configure project :expo-gradle-plugin:expo-autolinking-plugin-shared
+Evaluating project ':expo-gradle-plugin:expo-autolinking-plugin-shared' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-autolinking\android\expo-gradle-plugin\expo-autolinking-plugin-shared\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm']
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.serialization', version: '1.9.24']
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+
+> Configure project :expo-gradle-plugin:expo-autolinking-settings-plugin
+Evaluating project ':expo-gradle-plugin:expo-autolinking-settings-plugin' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-autolinking\android\expo-gradle-plugin\expo-autolinking-settings-plugin\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm']
+Resolved plugin [id: 'java-gradle-plugin']
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+Resolved plugin [id: 'expo-autolinking-settings']
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors (Thread[included builds,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors (Thread[included builds,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker,5,main]) started.
+Resolve mutations for :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 3,5,main]) started.
+:gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 2,5,main]) started.
+:gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin (Thread[included builds,5,main]) started.
+Resolve mutations for :gradle-plugin:settings-plugin:pluginDescriptors (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors (Thread[Execution worker,5,main]) started.
+Resolve mutations for :gradle-plugin:shared:compileKotlin (Thread[Execution worker Thread 3,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors (Thread[Execution worker,5,main]) started.
+:gradle-plugin:settings-plugin:pluginDescriptors (Thread[Execution worker Thread 2,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin (Thread[included builds,5,main]) started.
+:gradle-plugin:shared:compileKotlin (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors' as it is up-to-date.
+
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':gradle-plugin:settings-plugin:pluginDescriptors' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle-plugin:settings-plugin:pluginDescriptors' as it is up-to-date.
+Resolve mutations for :gradle-plugin:settings-plugin:processResources (Thread[Execution worker,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-settings-plugin:processResources (Thread[Execution worker Thread 2,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-settings-plugin:processResources (Thread[Execution worker Thread 2,5,main]) started.
+:gradle-plugin:settings-plugin:processResources (Thread[Execution worker,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:processResources UP-TO-DATE
+Caching disabled for task ':expo-gradle-plugin:expo-autolinking-settings-plugin:processResources' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-gradle-plugin:expo-autolinking-settings-plugin:processResources' as it is up-to-date.
+
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+Caching disabled for task ':gradle-plugin:settings-plugin:processResources' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle-plugin:settings-plugin:processResources' as it is up-to-date.
+
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+Caching disabled for task ':gradle-plugin:shared:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':gradle-plugin:shared:compileKotlin' as it is up-to-date.
+Resolve mutations for :gradle-plugin:shared:compileJava (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin UP-TO-DATE
+Caching disabled for task ':expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin' as it is up-to-date.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava (Thread[included builds,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava (Thread[included builds,5,main]) started.
+:gradle-plugin:shared:compileJava (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava NO-SOURCE
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava' as it has no source files and no previous output files.
+
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+Skipping task ':gradle-plugin:shared:compileJava' as it has no source files and no previous output files.
+Resolve mutations for :gradle-plugin:shared:processResources (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin-shared:processResources (Thread[included builds,5,main]) started.
+:gradle-plugin:shared:processResources (Thread[Execution worker Thread 4,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin-shared:processResources (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+Skipping task ':gradle-plugin:shared:processResources' as it has no source files and no previous output files.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:processResources NO-SOURCE
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin-shared:processResources' as it has no source files and no previous output files.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin-shared:classes (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :gradle-plugin:shared:classes (Thread[Execution worker Thread 4,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin-shared:classes (Thread[Execution worker Thread 10,5,main]) started.
+:gradle-plugin:shared:classes (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:classes UP-TO-DATE
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin-shared:classes' as it has no actions.
+
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+Skipping task ':gradle-plugin:shared:classes' as it has no actions.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin-shared:jar (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :gradle-plugin:shared:jar (Thread[Execution worker Thread 4,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin-shared:jar (Thread[Execution worker Thread 4,5,main]) started.
+:gradle-plugin:shared:jar (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+Caching disabled for task ':gradle-plugin:shared:jar' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle-plugin:shared:jar' as it is up-to-date.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:jar UP-TO-DATE
+Caching disabled for task ':expo-gradle-plugin:expo-autolinking-plugin-shared:jar' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin-shared:jar' as it is up-to-date.
+work action resolve shared.jar (project :gradle-plugin:shared) (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :gradle-plugin:settings-plugin:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+work action resolve expo-autolinking-plugin-shared-1.0.jar (project :expo-gradle-plugin:expo-autolinking-plugin-shared) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin (Thread[Execution worker Thread 4,5,main]) started.
+:gradle-plugin:settings-plugin:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+Caching disabled for task ':gradle-plugin:settings-plugin:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':gradle-plugin:settings-plugin:compileKotlin' as it is up-to-date.
+Resolve mutations for :gradle-plugin:settings-plugin:compileJava (Thread[Execution worker Thread 7,5,main]) started.
+:gradle-plugin:settings-plugin:compileJava (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin UP-TO-DATE
+Caching disabled for task ':expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin' as it is up-to-date.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+Skipping task ':gradle-plugin:settings-plugin:compileJava' as it has no source files and no previous output files.
+Resolve mutations for :gradle-plugin:settings-plugin:classes (Thread[Execution worker Thread 7,5,main]) started.
+:gradle-plugin:settings-plugin:classes (Thread[Execution worker Thread 7,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+Skipping task ':gradle-plugin:settings-plugin:classes' as it has no actions.
+Resolve mutations for :gradle-plugin:settings-plugin:jar (Thread[Execution worker Thread 7,5,main]) started.
+:gradle-plugin:settings-plugin:jar (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava NO-SOURCE
+Skipping task ':expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava' as it has no source files and no previous output files.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-settings-plugin:classes (Thread[Execution worker Thread 4,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-settings-plugin:classes (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:classes UP-TO-DATE
+Skipping task ':expo-gradle-plugin:expo-autolinking-settings-plugin:classes' as it has no actions.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-settings-plugin:jar (Thread[Execution worker Thread 4,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-settings-plugin:jar (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+Caching disabled for task ':gradle-plugin:settings-plugin:jar' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle-plugin:settings-plugin:jar' as it is up-to-date.
+
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:jar UP-TO-DATE
+Caching disabled for task ':expo-gradle-plugin:expo-autolinking-settings-plugin:jar' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-gradle-plugin:expo-autolinking-settings-plugin:jar' as it is up-to-date.
+Starting process 'command 'node''. Working directory: C:\wear2rest 2.0\Wear2RestNew\android Command: node --print require.resolve('expo-modules-autolinking/package.json', { paths: [require.resolve('expo/package.json')] })
+Successfully started process 'command 'node''
+Starting process 'command 'cmd''. Working directory: C:\wear2rest 2.0\Wear2RestNew\android Command: cmd /c node --no-warnings --eval require('expo/bin/autolinking') expo-modules-autolinking resolve --platform android --json
+Successfully started process 'command 'cmd''
+Starting process 'command 'node''. Working directory: C:\wear2rest 2.0\Wear2RestNew\android Command: node --print require.resolve('react-native/package.json')
+Successfully started process 'command 'node''
+Starting process 'command 'node''. Working directory: C:\wear2rest 2.0\Wear2RestNew\android Command: node --print require.resolve('@react-native/gradle-plugin/package.json', { paths: [require.resolve('react-native/package.json')] })
+Successfully started process 'command 'node''
+Settings evaluated using settings file 'C:\wear2rest 2.0\Wear2RestNew\android\settings.gradle'.
+Now considering [C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-dev-launcher\expo-dev-launcher-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-autolinking\android\expo-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\android, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-core\expo-module-gradle-plugin] as hierarchies to watch
+Now considering [C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-core\expo-module-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-dev-launcher\expo-dev-launcher-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-autolinking\android\expo-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\android] as hierarchies to watch
+Projects loaded. Root project using build file 'C:\wear2rest 2.0\Wear2RestNew\android\build.gradle'.
+Included projects: [root project 'Wear2Rest', project ':app', project ':expo', project ':expo-constants', project ':expo-dev-client', project ':expo-dev-launcher', project ':expo-dev-menu', project ':expo-dev-menu-interface', project ':expo-json-utils', project ':expo-manifests', project ':expo-modules-core', project ':expo-updates-interface', project ':react-native-async-storage_async-storage', project ':react-native-gesture-handler', project ':react-native-maps', project ':react-native-reanimated', project ':react-native-safe-area-context', project ':react-native-screens', project ':react-native-svg', project ':react-native-worklets']
+Registering project ':expo-gradle-plugin' in composite build. Will substitute for module ':expo-gradle-plugin'.
+Registering project ':expo-gradle-plugin:expo-autolinking-plugin' in composite build. Will substitute for module 'expo.modules:expo-autolinking-plugin'.
+Registering project ':expo-gradle-plugin:expo-autolinking-plugin-shared' in composite build. Will substitute for module 'expo.modules:expo-autolinking-plugin-shared'.
+Registering project ':expo-gradle-plugin:expo-autolinking-settings-plugin' in composite build. Will substitute for module 'expo.modules:expo-autolinking-settings-plugin'.
+
+> Configure project :expo-dev-launcher-gradle-plugin
+Evaluating project ':expo-dev-launcher-gradle-plugin' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-dev-launcher\expo-dev-launcher-gradle-plugin\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.1.20']
+Resolved plugin [id: 'java-gradle-plugin']
+Build 6af1b964-e759-4336-8900-39167b820d2d is started
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+Registering project ':expo-dev-launcher-gradle-plugin' in composite build. Will substitute for module 'expo.modules:expo-dev-launcher-gradle-plugin'.
+
+> Configure project :expo-module-gradle-plugin
+Evaluating project ':expo-module-gradle-plugin' using build file 'C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-core\expo-module-gradle-plugin\build.gradle.kts'.
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.1.20']
+Resolved plugin [id: 'java-gradle-plugin']
+Build 0c14472a-1ffb-43ae-945c-97deaadedb30 is started
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+Registering project ':expo-module-gradle-plugin' in composite build. Will substitute for module 'expo.modules:expo-module-gradle-plugin'.
+Registering project ':gradle-plugin' in composite build. Will substitute for module ':gradle-plugin-root'.
+Registering project ':gradle-plugin:react-native-gradle-plugin' in composite build. Will substitute for module 'com.facebook.react:react-native-gradle-plugin'.
+Registering project ':gradle-plugin:settings-plugin' in composite build. Will substitute for module 'com.facebook.react:settings-plugin'.
+Registering project ':gradle-plugin:shared' in composite build. Will substitute for module 'com.facebook.react:shared'.
+Registering project ':gradle-plugin:shared-testutil' in composite build. Will substitute for module 'com.facebook.react:shared-testutil'.
+Resolve mutations for :expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 10,5,main]) started.
+work action resolve expo-autolinking-plugin-shared-1.0.jar (project :expo-gradle-plugin:expo-autolinking-plugin-shared) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 7,5,main]) started.
+:expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 10,5,main]) started.
+:gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :gradle-plugin:react-native-gradle-plugin:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+:gradle-plugin:react-native-gradle-plugin:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin:compileKotlin (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+
+> Task :expo-dev-launcher-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':expo-dev-launcher-gradle-plugin:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :expo-module-gradle-plugin:pluginDescriptors (Thread[Execution worker Thread 10,5,main]) started.
+:expo-module-gradle-plugin:pluginDescriptors (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :expo-module-gradle-plugin:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':expo-module-gradle-plugin:pluginDescriptors' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-module-gradle-plugin:pluginDescriptors' as it is up-to-date.
+
+> Task :expo-dev-launcher-gradle-plugin:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':expo-dev-launcher-gradle-plugin:pluginDescriptors' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-dev-launcher-gradle-plugin:pluginDescriptors' as it is up-to-date.
+Resolve mutations for :expo-module-gradle-plugin:processResources (Thread[Execution worker Thread 10,5,main]) started.
+:expo-module-gradle-plugin:processResources (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :expo-module-gradle-plugin:processResources UP-TO-DATE
+Caching disabled for task ':expo-module-gradle-plugin:processResources' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-module-gradle-plugin:processResources' as it is up-to-date.
+
+> Task :expo-dev-launcher-gradle-plugin:processResources UP-TO-DATE
+Caching disabled for task ':expo-dev-launcher-gradle-plugin:processResources' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-dev-launcher-gradle-plugin:processResources' as it is up-to-date.
+
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+Caching disabled for task ':gradle-plugin:react-native-gradle-plugin:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':gradle-plugin:react-native-gradle-plugin:compileKotlin' as it is up-to-date.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileKotlin UP-TO-DATE
+Caching disabled for task ':expo-gradle-plugin:expo-autolinking-plugin:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin:compileKotlin' as it is up-to-date.
+Resolve mutations for :gradle-plugin:react-native-gradle-plugin:compileJava (Thread[Execution worker Thread 7,5,main]) started.
+other build task :gradle-plugin:react-native-gradle-plugin:compileKotlin (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin:compileJava (Thread[Execution worker Thread 5,5,main]) started.
+other build task :gradle-plugin:react-native-gradle-plugin:compileKotlin (Thread[Execution worker Thread 10,5,main]) started.
+:gradle-plugin:react-native-gradle-plugin:compileJava (Thread[Execution worker Thread 7,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin:compileJava (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+Skipping task ':gradle-plugin:react-native-gradle-plugin:compileJava' as it has no source files and no previous output files.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileJava NO-SOURCE
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin:compileJava' as it has no source files and no previous output files.
+Resolve mutations for :gradle-plugin:react-native-gradle-plugin:pluginDescriptors (Thread[Execution worker Thread 7,5,main]) started.
+other build task :gradle-plugin:react-native-gradle-plugin:compileJava (Thread[Execution worker Thread 10,5,main]) started.
+other build task :gradle-plugin:react-native-gradle-plugin:compileJava (Thread[Execution worker Thread 6,5,main]) started.
+:gradle-plugin:react-native-gradle-plugin:pluginDescriptors (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors (Thread[Execution worker Thread 5,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':gradle-plugin:react-native-gradle-plugin:pluginDescriptors' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle-plugin:react-native-gradle-plugin:pluginDescriptors' as it is up-to-date.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors' as it is up-to-date.
+Resolve mutations for :gradle-plugin:react-native-gradle-plugin:processResources (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin:processResources (Thread[Execution worker Thread 5,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin:processResources (Thread[Execution worker Thread 5,5,main]) started.
+:gradle-plugin:react-native-gradle-plugin:processResources (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+Caching disabled for task ':gradle-plugin:react-native-gradle-plugin:processResources' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle-plugin:react-native-gradle-plugin:processResources' as it is up-to-date.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin:processResources UP-TO-DATE
+Caching disabled for task ':expo-gradle-plugin:expo-autolinking-plugin:processResources' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin:processResources' as it is up-to-date.
+Resolve mutations for :gradle-plugin:react-native-gradle-plugin:classes (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin:classes (Thread[Execution worker Thread 5,5,main]) started.
+:gradle-plugin:react-native-gradle-plugin:classes (Thread[Execution worker Thread 7,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin:classes (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin:classes UP-TO-DATE
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin:classes' as it has no actions.
+
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+Skipping task ':gradle-plugin:react-native-gradle-plugin:classes' as it has no actions.
+Resolve mutations for :gradle-plugin:react-native-gradle-plugin:jar (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin:jar (Thread[Execution worker Thread 5,5,main]) started.
+:gradle-plugin:react-native-gradle-plugin:jar (Thread[Execution worker Thread 7,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin:jar (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+Caching disabled for task ':gradle-plugin:react-native-gradle-plugin:jar' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle-plugin:react-native-gradle-plugin:jar' as it is up-to-date.
+
+> Task :expo-gradle-plugin:expo-autolinking-plugin:jar UP-TO-DATE
+Caching disabled for task ':expo-gradle-plugin:expo-autolinking-plugin:jar' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-gradle-plugin:expo-autolinking-plugin:jar' as it is up-to-date.
+work action resolve main (project :gradle-plugin:react-native-gradle-plugin) (Thread[Execution worker Thread 7,5,main]) started.
+work action resolve main (project :gradle-plugin:react-native-gradle-plugin) (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :expo-module-gradle-plugin:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+work action resolve main (project :gradle-plugin:react-native-gradle-plugin) (Thread[Execution worker Thread 6,5,main]) started.
+work action resolve main (project :gradle-plugin:react-native-gradle-plugin) (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :expo-dev-launcher-gradle-plugin:compileKotlin (Thread[Execution worker Thread 6,5,main]) started.
+:expo-module-gradle-plugin:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+:expo-dev-launcher-gradle-plugin:compileKotlin (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :expo-module-gradle-plugin:compileKotlin UP-TO-DATE
+Caching disabled for task ':expo-module-gradle-plugin:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':expo-module-gradle-plugin:compileKotlin' as it is up-to-date.
+Resolve mutations for :expo-module-gradle-plugin:compileJava (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :expo-dev-launcher-gradle-plugin:compileKotlin UP-TO-DATE
+Caching disabled for task ':expo-dev-launcher-gradle-plugin:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':expo-dev-launcher-gradle-plugin:compileKotlin' as it is up-to-date.
+Resolve mutations for :expo-dev-launcher-gradle-plugin:compileJava (Thread[Execution worker Thread 6,5,main]) started.
+:expo-module-gradle-plugin:compileJava (Thread[Execution worker Thread 7,5,main]) started.
+:expo-dev-launcher-gradle-plugin:compileJava (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :expo-dev-launcher-gradle-plugin:compileJava NO-SOURCE
+Skipping task ':expo-dev-launcher-gradle-plugin:compileJava' as it has no source files and no previous output files.
+
+> Task :expo-module-gradle-plugin:compileJava NO-SOURCE
+Skipping task ':expo-module-gradle-plugin:compileJava' as it has no source files and no previous output files.
+Resolve mutations for :expo-module-gradle-plugin:classes (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :expo-dev-launcher-gradle-plugin:classes (Thread[Execution worker Thread 6,5,main]) started.
+:expo-module-gradle-plugin:classes (Thread[Execution worker Thread 7,5,main]) started.
+:expo-dev-launcher-gradle-plugin:classes (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :expo-module-gradle-plugin:classes UP-TO-DATE
+Skipping task ':expo-module-gradle-plugin:classes' as it has no actions.
+Resolve mutations for :expo-module-gradle-plugin:jar (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :expo-dev-launcher-gradle-plugin:classes UP-TO-DATE
+Skipping task ':expo-dev-launcher-gradle-plugin:classes' as it has no actions.
+Resolve mutations for :expo-dev-launcher-gradle-plugin:jar (Thread[Execution worker Thread 6,5,main]) started.
+:expo-module-gradle-plugin:jar (Thread[Execution worker Thread 7,5,main]) started.
+:expo-dev-launcher-gradle-plugin:jar (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :expo-module-gradle-plugin:jar UP-TO-DATE
+Caching disabled for task ':expo-module-gradle-plugin:jar' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-module-gradle-plugin:jar' as it is up-to-date.
+
+> Task :expo-dev-launcher-gradle-plugin:jar UP-TO-DATE
+Caching disabled for task ':expo-dev-launcher-gradle-plugin:jar' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':expo-dev-launcher-gradle-plugin:jar' as it is up-to-date.
+
+> Configure project :
+Evaluating root project 'Wear2Rest' using build file 'C:\wear2rest 2.0\Wear2RestNew\android\build.gradle'.
+Found project 'project :expo-gradle-plugin:expo-autolinking-plugin' as substitute for module 'expo.modules:expo-autolinking-plugin'.
+Found project 'project :expo-dev-launcher-gradle-plugin' as substitute for module 'expo.modules:expo-dev-launcher-gradle-plugin'.
+Found project 'project :expo-module-gradle-plugin' as substitute for module 'expo.modules:expo-module-gradle-plugin'.
+Found project 'project :gradle-plugin:react-native-gradle-plugin' as substitute for module 'com.facebook.react:react-native-gradle-plugin'.
+Found project 'project :expo-gradle-plugin:expo-autolinking-plugin-shared' as substitute for module 'expo.modules:expo-autolinking-plugin-shared'.
+Found project 'project :gradle-plugin:react-native-gradle-plugin' as substitute for module 'com.facebook.react:react-native-gradle-plugin'.
+Found project 'project :gradle-plugin:react-native-gradle-plugin' as substitute for module 'com.facebook.react:react-native-gradle-plugin'.
+Found project 'project :expo-gradle-plugin:expo-autolinking-plugin-shared' as substitute for module 'expo.modules:expo-autolinking-plugin-shared'.
+Ignoring listeners of task graph ready event, as this build (:expo-gradle-plugin) has already executed work.
+Ignoring listeners of task graph ready event, as this build (:gradle-plugin) has already executed work.
+Resolve mutations for :expo-dev-launcher-gradle-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[included builds,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[included builds Thread 2,5,main]) started.
+:expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[included builds Thread 2,5,main]) started.
+:expo-dev-launcher-gradle-plugin:checkKotlinGradlePluginConfigurationErrors (Thread[included builds,5,main]) started.
+Resolve mutations for :expo-gradle-plugin:expo-autolinking-plugin:compileKotlin (Thread[included builds Thread 2,5,main]) started.
+Resolve mutations for :expo-dev-launcher-gradle-plugin:pluginDescriptors (Thread[included builds,5,main]) started.
+:expo-dev-launcher-gradle-plugin:pluginDescriptors (Thread[included builds,5,main]) started.
+Resolve mutations for :expo-dev-launcher-gradle-plugin:processResources (Thread[included builds,5,main]) started.
+:expo-dev-launcher-gradle-plugin:processResources (Thread[included builds,5,main]) started.
+Build 6af1b964-e759-4336-8900-39167b820d2d is closed
+Build a951e42d-b00f-473c-8a28-dbc42469d9d5 is closed
+Build 0c14472a-1ffb-43ae-945c-97deaadedb30 is closed
+Build 605f3600-35e9-4552-97a9-5524ae037077 is closed
+
+[Incubating] Problems report is available at: file:///C:/wear2rest%202.0/Wear2RestNew/android/build/reports/problems/problems-report.html
+.\gradlew.bat : 
+At line:1 char:13
++ cd android; 
+.\gradlew.bat 
+assembleDebug 
+--stacktrace --info > 
+..\grad ...
++             ~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo       
+       : NotSpecified:   
+  (:String) [], Remote   
+ Exception
+    + FullyQualifiedErro 
+   rId : NativeCommandE  
+  rror
+ 
+FAILURE: Build failed 
+with an exception.
+
+* Where:
+Build file 'C:\wear2rest 
+2.0\Wear2RestNew\android\
+build.gradle' line: 23
+
+* What went wrong:
+A problem occurred 
+evaluating root project 
+'Wear2Rest'.
+> Failed to apply plugin 
+'expo-root-project'.
+   > Can't find KSP 
+version for Kotlin 
+version '1.9.0'. You're 
+probably using an 
+unsupported version of 
+Kotlin. Supported 
+versions are: '2.2.20, 
+2.2.10, 2.2.0, 2.1.21, 
+2.1.20, 2.1.10, 2.1.0, 
+2.0.21, 2.0.20, 2.0.10, 
+2.0.0'
+
+* Try:
+> Run with --debug 
+option to get more log 
+output.
+> Run with --scan to get 
+full insights.
+> Get more help at 
+https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.GradleScri
+ptException: A problem 
+occurred evaluating root 
+project 'Wear2Rest'.
+	at org.gradle.groovy.scr
+ipts.internal.DefaultScri
+ptRunnerFactory$ScriptRun
+nerImpl.run(DefaultScript
+RunnerFactory.java:93)
+	at org.gradle.configurat
+ion.DefaultScriptPluginFa
+ctory$ScriptPluginImpl.la
+mbda$apply$1(DefaultScrip
+tPluginFactory.java:141)
+	at org.gradle.configurat
+ion.ProjectScriptTarget.a
+ddConfiguration(ProjectSc
+riptTarget.java:79)
+	at org.gradle.configurat
+ion.DefaultScriptPluginFa
+ctory$ScriptPluginImpl.ap
+ply(DefaultScriptPluginFa
+ctory.java:144)
+	at org.gradle.configurat
+ion.BuildOperationScriptP
+lugin$1.run(BuildOperatio
+nScriptPlugin.java:68)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$1.execute(De
+faultBuildOperationRunner
+.java:30)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$1.execute(De
+faultBuildOperationRunner
+.java:27)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$2.execute(De
+faultBuildOperationRunner
+.java:67)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$2.execute(De
+faultBuildOperationRunner
+.java:60)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.execute(Defa
+ultBuildOperationRunner.j
+ava:167)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.execute(Defa
+ultBuildOperationRunner.j
+ava:60)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.run(DefaultB
+uildOperationRunner.java:
+48)
+	at org.gradle.configurat
+ion.BuildOperationScriptP
+lugin.lambda$apply$0(Buil
+dOperationScriptPlugin.ja
+va:65)
+	at org.gradle.internal.c
+ode.DefaultUserCodeApplic
+ationContext.apply(Defaul
+tUserCodeApplicationConte
+xt.java:44)
+	at org.gradle.configurat
+ion.BuildOperationScriptP
+lugin.apply(BuildOperatio
+nScriptPlugin.java:65)
+	at org.gradle.api.intern
+al.project.DefaultProject
+StateRegistry$ProjectStat
+eImpl.lambda$applyToMutab
+leState$1(DefaultProjectS
+tateRegistry.java:435)
+	at org.gradle.api.intern
+al.project.DefaultProject
+StateRegistry$ProjectStat
+eImpl.fromMutableState(De
+faultProjectStateRegistry
+.java:453)
+	at org.gradle.api.intern
+al.project.DefaultProject
+StateRegistry$ProjectStat
+eImpl.applyToMutableState
+(DefaultProjectStateRegis
+try.java:434)
+	at org.gradle.configurat
+ion.project.BuildScriptPr
+ocessor.execute(BuildScri
+ptProcessor.java:46)
+	at org.gradle.configurat
+ion.project.BuildScriptPr
+ocessor.execute(BuildScri
+ptProcessor.java:27)
+	at org.gradle.configurat
+ion.project.ConfigureActi
+onsProjectEvaluator.evalu
+ate(ConfigureActionsProje
+ctEvaluator.java:35)
+	at org.gradle.configurat
+ion.project.LifecycleProj
+ectEvaluator$EvaluateProj
+ect.lambda$run$0(Lifecycl
+eProjectEvaluator.java:10
+9)
+	at org.gradle.api.intern
+al.project.DefaultProject
+StateRegistry$ProjectStat
+eImpl.lambda$applyToMutab
+leState$1(DefaultProjectS
+tateRegistry.java:435)
+	at org.gradle.api.intern
+al.project.DefaultProject
+StateRegistry$ProjectStat
+eImpl.lambda$fromMutableS
+tate$2(DefaultProjectStat
+eRegistry.java:458)
+	at org.gradle.internal.w
+ork.DefaultWorkerLeaseSer
+vice.withReplacedLocks(De
+faultWorkerLeaseService.j
+ava:359)
+	at org.gradle.api.intern
+al.project.DefaultProject
+StateRegistry$ProjectStat
+eImpl.fromMutableState(De
+faultProjectStateRegistry
+.java:458)
+	at org.gradle.api.intern
+al.project.DefaultProject
+StateRegistry$ProjectStat
+eImpl.applyToMutableState
+(DefaultProjectStateRegis
+try.java:434)
+	at org.gradle.configurat
+ion.project.LifecycleProj
+ectEvaluator$EvaluateProj
+ect.run(LifecycleProjectE
+valuator.java:100)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$1.execute(De
+faultBuildOperationRunner
+.java:30)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$1.execute(De
+faultBuildOperationRunner
+.java:27)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$2.execute(De
+faultBuildOperationRunner
+.java:67)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$2.execute(De
+faultBuildOperationRunner
+.java:60)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.execute(Defa
+ultBuildOperationRunner.j
+ava:167)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.execute(Defa
+ultBuildOperationRunner.j
+ava:60)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.run(DefaultB
+uildOperationRunner.java:
+48)
+	at org.gradle.configurat
+ion.project.LifecycleProj
+ectEvaluator.evaluate(Lif
+ecycleProjectEvaluator.ja
+va:72)
+	at org.gradle.api.intern
+al.project.DefaultProject
+.evaluateUnchecked(Defaul
+tProject.java:827)
+	at org.gradle.api.intern
+al.project.ProjectLifecyc
+leController.lambda$ensur
+eSelfConfigured$2(Project
+LifecycleController.java:
+88)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.lambda$doTransition
+$14(StateTransitionContro
+ller.java:255)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.doTransition(StateT
+ransitionController.java:
+266)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.doTransition(StateT
+ransitionController.java:
+254)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.lambda$maybeTransit
+ionIfNotCurrentlyTransiti
+oning$10(StateTransitionC
+ontroller.java:199)
+	at org.gradle.internal.w
+ork.DefaultSynchronizer.w
+ithLock(DefaultSynchroniz
+er.java:36)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.maybeTransitionIfNo
+tCurrentlyTransitioning(S
+tateTransitionController.
+java:195)
+	at org.gradle.api.intern
+al.project.ProjectLifecyc
+leController.ensureSelfCo
+nfigured(ProjectLifecycle
+Controller.java:88)
+	at org.gradle.api.intern
+al.project.DefaultProject
+StateRegistry$ProjectStat
+eImpl.ensureConfigured(De
+faultProjectStateRegistry
+.java:400)
+	at org.gradle.execution.
+TaskPathProjectEvaluator.
+configure(TaskPathProject
+Evaluator.java:70)
+	at org.gradle.execution.
+TaskPathProjectEvaluator.
+configureHierarchy(TaskPa
+thProjectEvaluator.java:8
+4)
+	at org.gradle.configurat
+ion.DefaultProjectsPrepar
+er.prepareProjects(Defaul
+tProjectsPreparer.java:50
+)
+	at org.gradle.configurat
+ion.BuildTreePreparingPro
+jectsPreparer.prepareProj
+ects(BuildTreePreparingPr
+ojectsPreparer.java:65)
+	at org.gradle.configurat
+ion.BuildOperationFiringP
+rojectsPreparer$Configure
+Build.run(BuildOperationF
+iringProjectsPreparer.jav
+a:52)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$1.execute(De
+faultBuildOperationRunner
+.java:30)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$1.execute(De
+faultBuildOperationRunner
+.java:27)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$2.execute(De
+faultBuildOperationRunner
+.java:67)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$2.execute(De
+faultBuildOperationRunner
+.java:60)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.execute(Defa
+ultBuildOperationRunner.j
+ava:167)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.execute(Defa
+ultBuildOperationRunner.j
+ava:60)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.run(DefaultB
+uildOperationRunner.java:
+48)
+	at org.gradle.configurat
+ion.BuildOperationFiringP
+rojectsPreparer.preparePr
+ojects(BuildOperationFiri
+ngProjectsPreparer.java:4
+0)
+	at org.gradle.initializa
+tion.VintageBuildModelCon
+troller.lambda$preparePro
+jects$2(VintageBuildModel
+Controller.java:84)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.lambda$doTransition
+$14(StateTransitionContro
+ller.java:255)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.doTransition(StateT
+ransitionController.java:
+266)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.doTransition(StateT
+ransitionController.java:
+254)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.lambda$transitionIf
+NotPreviously$11(StateTra
+nsitionController.java:21
+3)
+	at org.gradle.internal.w
+ork.DefaultSynchronizer.w
+ithLock(DefaultSynchroniz
+er.java:36)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.transitionIfNotPrev
+iously(StateTransitionCon
+troller.java:209)
+	at org.gradle.initializa
+tion.VintageBuildModelCon
+troller.prepareProjects(V
+intageBuildModelControlle
+r.java:84)
+	at org.gradle.initializa
+tion.VintageBuildModelCon
+troller.prepareToSchedule
+Tasks(VintageBuildModelCo
+ntroller.java:71)
+	at org.gradle.internal.b
+uild.DefaultBuildLifecycl
+eController.lambda$prepar
+eToScheduleTasks$6(Defaul
+tBuildLifecycleController
+.java:175)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.lambda$doTransition
+$14(StateTransitionContro
+ller.java:255)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.doTransition(StateT
+ransitionController.java:
+266)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.doTransition(StateT
+ransitionController.java:
+254)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.lambda$maybeTransit
+ion$9(StateTransitionCont
+roller.java:190)
+	at org.gradle.internal.w
+ork.DefaultSynchronizer.w
+ithLock(DefaultSynchroniz
+er.java:36)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.maybeTransition(Sta
+teTransitionController.ja
+va:186)
+	at org.gradle.internal.b
+uild.DefaultBuildLifecycl
+eController.prepareToSche
+duleTasks(DefaultBuildLif
+ecycleController.java:173
+)
+	at org.gradle.internal.b
+uildtree.DefaultBuildTree
+WorkPreparer.scheduleRequ
+estedTasks(DefaultBuildTr
+eeWorkPreparer.java:36)
+	at org.gradle.internal.c
+c.impl.VintageBuildTreeWo
+rkController$scheduleAndR
+unRequestedTasks$1.apply(
+VintageBuildTreeWorkContr
+oller.kt:36)
+	at org.gradle.internal.c
+c.impl.VintageBuildTreeWo
+rkController$scheduleAndR
+unRequestedTasks$1.apply(
+VintageBuildTreeWorkContr
+oller.kt:35)
+	at org.gradle.composite.
+internal.DefaultIncludedB
+uildTaskGraph.withNewWork
+Graph(DefaultIncludedBuil
+dTaskGraph.java:112)
+	at org.gradle.internal.c
+c.impl.VintageBuildTreeWo
+rkController.scheduleAndR
+unRequestedTasks(VintageB
+uildTreeWorkController.kt
+:35)
+	at org.gradle.internal.b
+uildtree.DefaultBuildTree
+LifecycleController.lambd
+a$scheduleAndRunTasks$1(D
+efaultBuildTreeLifecycleC
+ontroller.java:77)
+	at org.gradle.internal.b
+uildtree.DefaultBuildTree
+LifecycleController.lambd
+a$runBuild$4(DefaultBuild
+TreeLifecycleController.j
+ava:120)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.lambda$transition$6
+(StateTransitionControlle
+r.java:169)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.doTransition(StateT
+ransitionController.java:
+266)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.lambda$transition$7
+(StateTransitionControlle
+r.java:169)
+	at org.gradle.internal.w
+ork.DefaultSynchronizer.w
+ithLock(DefaultSynchroniz
+er.java:46)
+	at org.gradle.internal.m
+odel.StateTransitionContr
+oller.transition(StateTra
+nsitionController.java:16
+9)
+	at org.gradle.internal.b
+uildtree.DefaultBuildTree
+LifecycleController.runBu
+ild(DefaultBuildTreeLifec
+ycleController.java:117)
+	at org.gradle.internal.b
+uildtree.DefaultBuildTree
+LifecycleController.sched
+uleAndRunTasks(DefaultBui
+ldTreeLifecycleController
+.java:77)
+	at org.gradle.internal.b
+uildtree.DefaultBuildTree
+LifecycleController.sched
+uleAndRunTasks(DefaultBui
+ldTreeLifecycleController
+.java:72)
+	at org.gradle.tooling.in
+ternal.provider.ExecuteBu
+ildActionRunner.run(Execu
+teBuildActionRunner.java:
+31)
+	at org.gradle.launcher.e
+xec.ChainingBuildActionRu
+nner.run(ChainingBuildAct
+ionRunner.java:35)
+	at org.gradle.internal.b
+uildtree.ProblemReporting
+BuildActionRunner.run(Pro
+blemReportingBuildActionR
+unner.java:49)
+	at org.gradle.launcher.e
+xec.BuildOutcomeReporting
+BuildActionRunner.run(Bui
+ldOutcomeReportingBuildAc
+tionRunner.java:71)
+	at org.gradle.tooling.in
+ternal.provider.FileSyste
+mWatchingBuildActionRunne
+r.run(FileSystemWatchingB
+uildActionRunner.java:135
+)
+	at org.gradle.launcher.e
+xec.BuildCompletionNotify
+ingBuildActionRunner.run(
+BuildCompletionNotifyingB
+uildActionRunner.java:41)
+	at org.gradle.launcher.e
+xec.RootBuildLifecycleBui
+ldActionExecutor.lambda$e
+xecute$0(RootBuildLifecyc
+leBuildActionExecutor.jav
+a:54)
+	at org.gradle.composite.
+internal.DefaultRootBuild
+State.run(DefaultRootBuil
+dState.java:130)
+	at org.gradle.launcher.e
+xec.RootBuildLifecycleBui
+ldActionExecutor.execute(
+RootBuildLifecycleBuildAc
+tionExecutor.java:54)
+	at org.gradle.internal.b
+uildtree.InitDeprecationL
+oggingActionExecutor.exec
+ute(InitDeprecationLoggin
+gActionExecutor.java:62)
+	at org.gradle.internal.b
+uildtree.InitProblems.exe
+cute(InitProblems.java:36
+)
+	at org.gradle.internal.b
+uildtree.DefaultBuildTree
+Context.execute(DefaultBu
+ildTreeContext.java:40)
+	at org.gradle.launcher.e
+xec.BuildTreeLifecycleBui
+ldActionExecutor.lambda$e
+xecute$0(BuildTreeLifecyc
+leBuildActionExecutor.jav
+a:71)
+	at org.gradle.internal.b
+uildtree.BuildTreeState.r
+un(BuildTreeState.java:60
+)
+	at org.gradle.launcher.e
+xec.BuildTreeLifecycleBui
+ldActionExecutor.execute(
+BuildTreeLifecycleBuildAc
+tionExecutor.java:71)
+	at org.gradle.launcher.e
+xec.RunAsBuildOperationBu
+ildActionExecutor$2.call(
+RunAsBuildOperationBuildA
+ctionExecutor.java:67)
+	at org.gradle.launcher.e
+xec.RunAsBuildOperationBu
+ildActionExecutor$2.call(
+RunAsBuildOperationBuildA
+ctionExecutor.java:63)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$CallableBuil
+dOperationWorker.execute(
+DefaultBuildOperationRunn
+er.java:210)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$CallableBuil
+dOperationWorker.execute(
+DefaultBuildOperationRunn
+er.java:205)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$2.execute(De
+faultBuildOperationRunner
+.java:67)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$2.execute(De
+faultBuildOperationRunner
+.java:60)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.execute(Defa
+ultBuildOperationRunner.j
+ava:167)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.execute(Defa
+ultBuildOperationRunner.j
+ava:60)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.call(Default
+BuildOperationRunner.java
+:54)
+	at org.gradle.launcher.e
+xec.RunAsBuildOperationBu
+ildActionExecutor.execute
+(RunAsBuildOperationBuild
+ActionExecutor.java:63)
+	at org.gradle.launcher.e
+xec.RunAsWorkerThreadBuil
+dActionExecutor.lambda$ex
+ecute$0(RunAsWorkerThread
+BuildActionExecutor.java:
+36)
+	at org.gradle.internal.w
+ork.DefaultWorkerLeaseSer
+vice.withLocks(DefaultWor
+kerLeaseService.java:263)
+	at org.gradle.internal.w
+ork.DefaultWorkerLeaseSer
+vice.runAsWorkerThread(De
+faultWorkerLeaseService.j
+ava:127)
+	at org.gradle.launcher.e
+xec.RunAsWorkerThreadBuil
+dActionExecutor.execute(R
+unAsWorkerThreadBuildActi
+onExecutor.java:36)
+	at org.gradle.tooling.in
+ternal.provider.continuou
+s.ContinuousBuildActionEx
+ecutor.execute(Continuous
+BuildActionExecutor.java:
+110)
+	at org.gradle.tooling.in
+ternal.provider.Subscriba
+bleBuildActionExecutor.ex
+ecute(SubscribableBuildAc
+tionExecutor.java:64)
+	at org.gradle.internal.s
+ession.DefaultBuildSessio
+nContext.execute(DefaultB
+uildSessionContext.java:4
+6)
+	at org.gradle.internal.b
+uildprocess.execution.Bui
+ldSessionLifecycleBuildAc
+tionExecutor$ActionImpl.a
+pply(BuildSessionLifecycl
+eBuildActionExecutor.java
+:92)
+	at org.gradle.internal.b
+uildprocess.execution.Bui
+ldSessionLifecycleBuildAc
+tionExecutor$ActionImpl.a
+pply(BuildSessionLifecycl
+eBuildActionExecutor.java
+:80)
+	at org.gradle.internal.s
+ession.BuildSessionState.
+run(BuildSessionState.jav
+a:73)
+	at org.gradle.internal.b
+uildprocess.execution.Bui
+ldSessionLifecycleBuildAc
+tionExecutor.execute(Buil
+dSessionLifecycleBuildAct
+ionExecutor.java:62)
+	at org.gradle.internal.b
+uildprocess.execution.Bui
+ldSessionLifecycleBuildAc
+tionExecutor.execute(Buil
+dSessionLifecycleBuildAct
+ionExecutor.java:41)
+	at org.gradle.internal.b
+uildprocess.execution.Sta
+rtParamsValidatingActionE
+xecutor.execute(StartPara
+msValidatingActionExecuto
+r.java:64)
+	at org.gradle.internal.b
+uildprocess.execution.Sta
+rtParamsValidatingActionE
+xecutor.execute(StartPara
+msValidatingActionExecuto
+r.java:32)
+	at org.gradle.internal.b
+uildprocess.execution.Ses
+sionFailureReportingActio
+nExecutor.execute(Session
+FailureReportingActionExe
+cutor.java:51)
+	at org.gradle.internal.b
+uildprocess.execution.Ses
+sionFailureReportingActio
+nExecutor.execute(Session
+FailureReportingActionExe
+cutor.java:39)
+	at org.gradle.internal.b
+uildprocess.execution.Set
+upLoggingActionExecutor.e
+xecute(SetupLoggingAction
+Executor.java:47)
+	at org.gradle.internal.b
+uildprocess.execution.Set
+upLoggingActionExecutor.e
+xecute(SetupLoggingAction
+Executor.java:31)
+	at org.gradle.launcher.d
+aemon.server.exec.Execute
+Build.doBuild(ExecuteBuil
+d.java:70)
+	at org.gradle.launcher.d
+aemon.server.exec.BuildCo
+mmandOnly.execute(BuildCo
+mmandOnly.java:37)
+	at org.gradle.launcher.d
+aemon.server.api.DaemonCo
+mmandExecution.proceed(Da
+emonCommandExecution.java
+:104)
+	at org.gradle.launcher.d
+aemon.server.exec.WatchFo
+rDisconnection.execute(Wa
+tchForDisconnection.java:
+39)
+	at org.gradle.launcher.d
+aemon.server.api.DaemonCo
+mmandExecution.proceed(Da
+emonCommandExecution.java
+:104)
+	at org.gradle.launcher.d
+aemon.server.exec.ResetDe
+precationLogger.execute(R
+esetDeprecationLogger.jav
+a:29)
+	at org.gradle.launcher.d
+aemon.server.api.DaemonCo
+mmandExecution.proceed(Da
+emonCommandExecution.java
+:104)
+	at org.gradle.launcher.d
+aemon.server.exec.Request
+StopIfSingleUsedDaemon.ex
+ecute(RequestStopIfSingle
+UsedDaemon.java:35)
+	at org.gradle.launcher.d
+aemon.server.api.DaemonCo
+mmandExecution.proceed(Da
+emonCommandExecution.java
+:104)
+	at org.gradle.launcher.d
+aemon.server.exec.Forward
+ClientInput.lambda$execut
+e$0(ForwardClientInput.ja
+va:40)
+	at org.gradle.internal.d
+aemon.clientinput.ClientI
+nputForwarder.forwardInpu
+t(ClientInputForwarder.ja
+va:80)
+	at org.gradle.launcher.d
+aemon.server.exec.Forward
+ClientInput.execute(Forwa
+rdClientInput.java:37)
+	at org.gradle.launcher.d
+aemon.server.api.DaemonCo
+mmandExecution.proceed(Da
+emonCommandExecution.java
+:104)
+	at org.gradle.launcher.d
+aemon.server.exec.LogAndC
+heckHealth.execute(LogAnd
+CheckHealth.java:64)
+	at org.gradle.launcher.d
+aemon.server.api.DaemonCo
+mmandExecution.proceed(Da
+emonCommandExecution.java
+:104)
+	at org.gradle.launcher.d
+aemon.server.exec.LogToCl
+ient.doBuild(LogToClient.
+java:63)
+	at org.gradle.launcher.d
+aemon.server.exec.BuildCo
+mmandOnly.execute(BuildCo
+mmandOnly.java:37)
+	at org.gradle.launcher.d
+aemon.server.api.DaemonCo
+mmandExecution.proceed(Da
+emonCommandExecution.java
+:104)
+	at org.gradle.launcher.d
+aemon.server.exec.Establi
+shBuildEnvironment.doBuil
+d(EstablishBuildEnvironme
+nt.java:84)
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+28 actionable tasks: 28 up-to-date
+Watched directory hierarchies: [C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-core\expo-module-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-dev-launcher\expo-dev-launcher-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\expo-modules-autolinking\android\expo-gradle-plugin, C:\wear2rest 2.0\Wear2RestNew\node_modules\@react-native\gradle-plugin]
+	at org.gradle.launcher.d
+aemon.server.exec.BuildCo
+mmandOnly.execute(BuildCo
+mmandOnly.java:37)
+	at org.gradle.launcher.d
+aemon.server.api.DaemonCo
+mmandExecution.proceed(Da
+emonCommandExecution.java
+:104)
+	at org.gradle.launcher.d
+aemon.server.exec.StartBu
+ildOrRespondWithBusy$1.ru
+n(StartBuildOrRespondWith
+Busy.java:52)
+	at org.gradle.launcher.d
+aemon.server.DaemonStateC
+oordinator.lambda$runComm
+and$0(DaemonStateCoordina
+tor.java:321)
+	at org.gradle.internal.c
+oncurrent.ExecutorPolicy$
+CatchAndRecordFailures.on
+Execute(ExecutorPolicy.ja
+va:64)
+	at org.gradle.internal.c
+oncurrent.AbstractManaged
+Executor$1.run(AbstractMa
+nagedExecutor.java:48)
+Caused by: org.gradle.api
+.internal.plugins.PluginA
+pplicationException: 
+Failed to apply plugin 
+'expo-root-project'.
+	at org.gradle.api.intern
+al.plugins.DefaultPluginM
+anager.doApply(DefaultPlu
+ginManager.java:176)
+	at org.gradle.api.intern
+al.plugins.DefaultPluginM
+anager.apply(DefaultPlugi
+nManager.java:148)
+	at org.gradle.api.intern
+al.plugins.DefaultObjectC
+onfigurationAction.applyT
+ype(DefaultObjectConfigur
+ationAction.java:162)
+	at org.gradle.api.intern
+al.plugins.DefaultObjectC
+onfigurationAction.access
+$200(DefaultObjectConfigu
+rationAction.java:44)
+	at org.gradle.api.intern
+al.plugins.DefaultObjectC
+onfigurationAction$3.run(
+DefaultObjectConfiguratio
+nAction.java:99)
+	at org.gradle.api.intern
+al.plugins.DefaultObjectC
+onfigurationAction.execut
+e(DefaultObjectConfigurat
+ionAction.java:185)
+	at org.gradle.api.intern
+al.project.AbstractPlugin
+Aware.apply(AbstractPlugi
+nAware.java:49)
+	at org.gradle.api.intern
+al.project.DefaultProject
+.apply(DefaultProject.jav
+a:1555)
+	at org.gradle.api.intern
+al.project.ProjectScript.
+apply(ProjectScript.java:
+37)
+	at org.gradle.api.Script
+$apply$0.callCurrent(Unkn
+own Source)
+	at build_3rs7n2p9kip5dla
+y0qc5fd3wj.run(C:\wear2re
+st 2.0\Wear2RestNew\andro
+id\build.gradle:23)
+	at org.gradle.groovy.scr
+ipts.internal.DefaultScri
+ptRunnerFactory$ScriptRun
+nerImpl.run(DefaultScript
+RunnerFactory.java:91)
+	... 158 more
+Caused by: java.lang.Ille
+galStateException: Can't 
+find KSP version for 
+Kotlin version '1.9.0'. 
+You're probably using an 
+unsupported version of 
+Kotlin. Supported 
+versions are: '2.2.20, 
+2.2.10, 2.2.0, 2.1.21, 
+2.1.20, 2.1.10, 2.1.0, 
+2.0.21, 2.0.20, 2.0.10, 
+2.0.0'
+	at expo.modules.plugin.E
+xpoRootProjectPluginKt.de
+fineDefaultProperties$lam
+bda$7$lambda$6(ExpoRootPr
+ojectPlugin.kt:40)
+	at expo.modules.plugin.E
+xpoRootProjectPluginKt.ge
+tVersionOrDefault(ExpoRoo
+tProjectPlugin.kt:73)
+	at expo.modules.plugin.E
+xpoRootProjectPluginKt.de
+fineDefaultProperties(Exp
+oRootProjectPlugin.kt:36)
+	at expo.modules.plugin.E
+xpoRootProjectPlugin.appl
+y(ExpoRootProjectPlugin.k
+t:20)
+	at expo.modules.plugin.E
+xpoRootProjectPlugin.appl
+y(ExpoRootProjectPlugin.k
+t:14)
+	at org.gradle.api.intern
+al.plugins.ImperativeOnly
+PluginTarget.applyImperat
+ive(ImperativeOnlyPluginT
+arget.java:55)
+	at org.gradle.api.intern
+al.plugins.RuleBasedPlugi
+nTarget.applyImperative(R
+uleBasedPluginTarget.java
+:51)
+	at org.gradle.api.intern
+al.plugins.DefaultPluginM
+anager.addPlugin(DefaultP
+luginManager.java:190)
+	at org.gradle.api.intern
+al.plugins.DefaultPluginM
+anager.access$100(Default
+PluginManager.java:54)
+	at org.gradle.api.intern
+al.plugins.DefaultPluginM
+anager$AddPluginBuildOper
+ation.run(DefaultPluginMa
+nager.java:285)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$1.execute(De
+faultBuildOperationRunner
+.java:30)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$1.execute(De
+faultBuildOperationRunner
+.java:27)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$2.execute(De
+faultBuildOperationRunner
+.java:67)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner$2.execute(De
+faultBuildOperationRunner
+.java:60)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.execute(Defa
+ultBuildOperationRunner.j
+ava:167)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.execute(Defa
+ultBuildOperationRunner.j
+ava:60)
+	at org.gradle.internal.o
+perations.DefaultBuildOpe
+rationRunner.run(DefaultB
+uildOperationRunner.java:
+48)
+	at org.gradle.api.intern
+al.plugins.DefaultPluginM
+anager.lambda$doApply$0(D
+efaultPluginManager.java:
+170)
+	at org.gradle.internal.c
+ode.DefaultUserCodeApplic
+ationContext.apply(Defaul
+tUserCodeApplicationConte
+xt.java:44)
+	at org.gradle.api.intern
+al.plugins.DefaultPluginM
+anager.doApply(DefaultPlu
+ginManager.java:169)
+	... 169 more
+Caused by: java.util.NoSu
+chElementException: Key 
+1.9.0 is missing in the 
+map.
+	at kotlin.collections.Ma
+psKt__MapWithDefaultKt.ge
+tOrImplicitDefaultNullabl
+e(MapWithDefault.kt:24)
+	at kotlin.collections.Ma
+psKt__MapsKt.getValue(Map
+s.kt:369)
+	at expo.modules.plugin.E
+xpoRootProjectPluginKt.de
+fineDefaultProperties$lam
+bda$7$lambda$6(ExpoRootPr
+ojectPlugin.kt:38)
+	... 188 more
+
+
+BUILD FAILED in 3s
